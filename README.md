@@ -6,7 +6,7 @@
 
 <p align="center"><strong>abundance with ideas</strong></p>
 
-I’m SuniyUz. I build and tinker with Telegram tools, Android TV setups, and self-hosted streaming. I like taking an idea far enough to try it in everyday life.
+I’m Kamiloff. I build and tinker with Telegram tools, Android TV setups, and self-hosted streaming. I like taking an idea far enough to try it in everyday life.
 
 ## Selected projects
 
