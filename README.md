@@ -6,7 +6,7 @@
 
 <p align="center"><strong>abundance with ideas</strong></p>
 
-I’m Kamiloff. I build and tinker with Telegram tools, Android TV setups, and self-hosted streaming. I like taking an idea far enough to try it in everyday life.
+I’m Kamiloff. I build, test, and tinker with whatever makes me curious. I like trying new tools, seeing how things work, and turning ideas into projects.
 
 ## Selected projects
 
